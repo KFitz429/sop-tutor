@@ -15,7 +15,7 @@ flowchart TD
 
 > If you cannot explain it simply, then you don't fully understand it yet.
 
-[90-second walkthrough](Walkthrough.md)
+[Open the live Demo](https://sop-tutor-demo.onrender.com/) · [90-second walkthrough](Walkthrough.md)
 
 ## Friction Point
 
