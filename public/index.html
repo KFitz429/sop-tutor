@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SOP Tutor · Demo</title>
+  <link rel="stylesheet" href="/style.css" />
+  <script type="module" src="/app.mjs"></script>
+  <header>
+    <div class="wrap bar">
+      <div class="brand">
+        <svg aria-hidden="true"><use href="/icons.svg#book-open" /></svg>SOP
+        Tutor <small>Demo</small>
+      </div>
+      <nav aria-label="View as"></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <div>
+        <b id="eyebrow"></b>
+        <h1></h1>
+        <p id="intro"></p>
+      </div>
+      <div class="books" aria-hidden="true">
+        <i></i><i></i><i></i><span></span>
+      </div>
+    </div>
+    <div id="learner">
+      <section class="card ask">
+        <form autocomplete="off">
+          <label for="question">Ask a question</label>
+          <div class="field">
+            <input
+              id="question"
+              required
+              maxlength="240"
+              pattern=".*\S.*"
+              placeholder="How do I request VPN access?"
+            />
+            <button class="primary">
+              Ask
+              <svg aria-hidden="true">
+                <use href="/icons.svg#arrow-right" />
+              </svg>
+            </button>
+          </div>
+        </form>
+        <div class="examples"></div>
+        <div id="answer" aria-live="polite"></div>
+      </section>
+      <aside class="card">
+        <h2>SOP library</h2>
+        <div id="docs"></div>
+      </aside>
+    </div>
+    <section id="trainer" class="card" hidden></section>
+    <section id="admin" hidden></section>
+    <footer>
+      <span
+        ><svg aria-hidden="true"><use href="/icons.svg#lock-keyhole" /></svg
+        >Read-only · Synthetic Demo data only</span
+      >Session clears on refresh
+    </footer>
+  </main>
+  <dialog aria-labelledby="title">
+    <button aria-label="Close" id="close">×</button><b>Demo SOP</b>
+    <h2 id="title"></h2>
+    <article></article>
+  </dialog>
+</html>
